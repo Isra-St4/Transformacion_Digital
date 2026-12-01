@@ -11,14 +11,14 @@ La Transformación Digital integra tecnologías digitales en los procesos de una
 
 ## Contenido
 
-- `promedio.py`: función documentada que calcula el promedio de una lista de números.
+- `Cultura y sociedad.py`: función documentada que calcula el promedio de una lista de números.
 
 ## Ejecución
 
 Requiere Python 3.
 
 ```bash
-python promedio.py
+Cultura y Sociedad.py
 ```
 
 Salida esperada: `Promedio: 8.25`
